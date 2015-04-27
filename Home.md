@@ -1,6 +1,6 @@
-Welcome to the davisincubator.github.io wiki!
+Welcome to the davisig.org wiki!
 
 ## Editing your Member Profile
-Edit the document ```_data/members.yml``` to edit the content for your Member profile. 
+To edit the content for your member profile, edit the document ```_data/members.yml```.
 
 
